@@ -1,0 +1,16 @@
+{}[
+  {
+    "id": "1",
+    "nome": "Jogo Exemplo 1",
+    "preco": 19.90,
+    "linkEntrega": "https://exemplo.com/seu-link-de-entrega-1",
+    "chave": "CODIGO-EXEMPLO-001"
+  },
+  {
+    "id": "2",
+    "nome": "Jogo Exemplo 2",
+    "preco": 29.90,
+    "linkEntrega": "https://exemplo.com/seu-link-de-entrega-2",
+    "chave": "CODIGO-EXEMPLO-002"
+  }
+]
