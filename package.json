@@ -1,16 +1,15 @@
-{}[
-  {
-    "id": "1",
-    "nome": "Jogo Exemplo 1",
-    "preco": 19.90,
-    "linkEntrega": "https://exemplo.com/seu-link-de-entrega-1",
-    "chave": "CODIGO-EXEMPLO-001"
+{
+  "name": "reiso-games",
+  "version": "1.0.0",
+  "main": "servidor.js",
+  "scripts": {
+    "start": "node servidor.js"
   },
-  {
-    "id": "2",
-    "nome": "Jogo Exemplo 2",
-    "preco": 29.90,
-    "linkEntrega": "https://exemplo.com/seu-link-de-entrega-2",
-    "chave": "CODIGO-EXEMPLO-002"
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "nodemailer": "^6.9.14"
   }
-]
+}
+
+
